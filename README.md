@@ -1,1 +1,1 @@
-# chatbot-equipos-medicos
+# medical-manual-assistant
